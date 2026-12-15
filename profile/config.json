@@ -1,0 +1,128 @@
+{
+  "username": "kumarigarima09",
+  "shortName": "GARIMA",
+  "role": "AI/ML & Computer Vision Engineer building production AI systems",
+  "location": "Noida, India",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "crop": {
+      "left": 448,
+      "top": 242,
+      "width": 142,
+      "height": 142
+    },
+    "bgBrightnessCutoff": 205
+  },
+  "about": [
+    {
+      "message": "building: CareConnect & multi-agent workflows",
+      "date": "today"
+    },
+    {
+      "message": "learning: Agentic RAG & real-time CV pipelines",
+      "date": "this week"
+    },
+    {
+      "message": "shipped: CNG station YOLOv8 + ByteTrack analytics",
+      "date": "last month"
+    },
+    {
+      "message": "started: AI/ML & deep learning journey",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "OpenCV", "slug": "opencv" },
+    { "name": "YOLO", "slug": "yolo" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "LangChain", "slug": "langchain" },
+    { "name": "Scikit-learn", "slug": "scikitlearn" },
+    { "name": "XGBoost", "slug": "xgboost" },
+    { "name": "TensorFlow", "slug": "tensorflow" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "React", "slug": "react" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "C++", "slug": "cplusplus" }
+  ],
+  "projects": [
+    {
+      "name": "gas-station-monitoring",
+      "url": "https://github.com/kumarigarima09/gas-station-monitoring",
+      "description": "Real-time vehicle detection and queue analytics for CNG stations.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["YOLOv8", "ByteTrack", "FastAPI"]
+    },
+    {
+      "name": "careconnect-agent",
+      "url": "https://github.com/kumarigarima09/careconnect-agent",
+      "description": "Intelligent care coordination assistant powered by AI agents.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["AI Agents", "RAG", "LLM"]
+    },
+    {
+      "name": "nutrient-agent",
+      "url": "https://github.com/kumarigarima09/nutrient-agent",
+      "description": "AI nutrition analysis and personalized meal recommendation agent.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["AI Agent", "Python", "NLP"]
+    },
+    {
+      "name": "women-safety",
+      "url": "https://github.com/kumarigarima09/women-safety",
+      "description": "Computer vision pipeline for person detection and safety alerts.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["OpenCV", "Pose", "Alerts"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Portfolio",
+      "handle": "kumarigarima09.github.io",
+      "url": "https://kumarigarima09.github.io",
+      "slug": "globe"
+    },
+    {
+      "label": "GitHub",
+      "handle": "kumarigarima09",
+      "url": "https://github.com/kumarigarima09",
+      "slug": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "kumari-garima",
+      "url": "https://www.linkedin.com/in/kumari-garima-36bbb2286/",
+      "slug": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "kumari.garima2703",
+      "url": "mailto:kumari.garima2703@gmail.com",
+      "slug": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
