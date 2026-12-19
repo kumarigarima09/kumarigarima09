@@ -453,6 +453,7 @@
   <rect x="893.7" y="132.1" width="13.5" height="13.5" rx="2.5" fill="#24100F" class="sq" style="animation-delay:0.83s"/>
   <rect x="893.7" y="148.8" width="13.5" height="13.5" rx="2.5" fill="#24100F" class="sq" style="animation-delay:0.84s"/>
   <rect x="893.7" y="165.5" width="13.5" height="13.5" rx="2.5" fill="#24100F" class="sq" style="animation-delay:0.85s"/>
+  <rect x="893.7" y="182.2" width="13.5" height="13.5" rx="2.5" fill="#24100F" class="sq" style="animation-delay:0.85s"/>
   
   <text x="42" y="232" font-size="12.5" font-weight="400" fill="#A98F8B" class="t fade" style="animation-delay:0.25s">Year Graph · Highlighted squares mark longest streak</text>
 
