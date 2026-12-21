@@ -448,12 +448,13 @@
   <rect x="877.0" y="165.5" width="13.5" height="13.5" rx="2.5" fill="#F1E2DD" class="sq" style="animation-delay:0.83s"/>
   <rect x="877.0" y="182.2" width="13.5" height="13.5" rx="2.5" fill="#F1E2DD" class="sq" style="animation-delay:0.84s"/>
   <rect x="893.7" y="82.0" width="13.5" height="13.5" rx="2.5" fill="#F1E2DD" class="sq" style="animation-delay:0.81s"/>
+  <rect x="893.7" y="98.7" width="13.5" height="13.5" rx="2.5" fill="#F1E2DD" class="sq" style="animation-delay:0.81s"/>
   <rect x="292.5" y="148.8" width="13.5" height="13.5" rx="2.5" fill="#9A0B10" stroke="#1E0B0C" stroke-width="1" class="streak-day" style="animation-delay:0.55s"/>
   <text x="42" y="232" font-size="12.5" font-weight="400" fill="#7A5E5A" class="t fade" style="animation-delay:0.25s">Year Graph · Highlighted squares mark longest streak</text>
 
   <rect x="948" y="76" width="292" height="196" rx="12" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
   <g class="fade" style="animation-delay:0.3s">
-    <text x="968" y="108" font-size="18" font-weight="700" fill="#1E0B0C" class="t">36 contributions</text>
+    <text x="968" y="108" font-size="18" font-weight="700" fill="#1E0B0C" class="t">33 contributions</text>
     <text x="968" y="152" font-size="15" font-weight="700" fill="#E1141A" class="t">Longest: 1 days</text>
     <text x="968" y="174" font-size="12" font-weight="400" fill="#7A5E5A" class="t">2026-04-16 → 2026-04-16</text>
     <text x="968" y="218" font-size="15" font-weight="700" fill="#1E0B0C" class="t">Current: 0 days</text>
